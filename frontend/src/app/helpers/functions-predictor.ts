@@ -2,6 +2,11 @@ import * as tf from '@tensorflow/tfjs';
 import { normalize1DArray, normalize2DArray } from './normalization.helper';
 import { DynamicForecastingFunction } from '../models/dynamic-forecast-function.model';
 
+// Import @tensorflow/tfjs-core
+import * as tfCore from '@tensorflow/tfjs-core';
+// Adds the WebGL backend to the global backend registry.
+import '@tensorflow/tfjs-backend-webgl';
+
 export class FunctionPredictor {
 
   private model?: tf.Sequential;
@@ -13,8 +18,11 @@ export class FunctionPredictor {
   );
 
   public async forecast(forecastingFunction: DynamicForecastingFunction, updateCallback: (percentage: number) => void, batchSize: number = 4, epochs: number = 120): Promise<void> {
-    
-    console.log(forecastingFunction);
+
+    await tf.setBackend('webgl');
+    await tf.ready();
+  
+    console.log(tf.getBackend());
 
     this.model = this.createModel([forecastingFunction.series.length - 1]);
 
@@ -60,7 +68,7 @@ export class FunctionPredictor {
     console.log(`Prediction for ${input}: ${res}`);
   }
 
-  private createModel(inputShape:tf.Shape) {
+  private createModel(inputShape: tf.Shape) {
     const model = tf.sequential();
     model.add(tf.layers.dense({ units: 5, inputShape: inputShape, activation: "relu" }));
     model.add(tf.layers.dense({ units: 1 }));
@@ -98,7 +106,7 @@ export class FunctionPredictor {
       pred = pred[0];
     }
 
-    const res:any = await (pred as tf.Tensor).array()
+    const res: any = await (pred as tf.Tensor).array()
     return res[0][0].toFixed(4);
   }
 

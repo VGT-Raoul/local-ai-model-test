@@ -1,0 +1,2130 @@
+{
+    "data": [
+        {
+            "EnergyMeter_Id": "CH1000501234500000000000000162710",
+            "Series": [
+                {
+                    "name": "1-5:2.29.0",
+                    "data": [
+                        36.06,
+                        5.16,
+                        18.49,
+                        23.91,
+                        22.83,
+                        5.35,
+                        1.59,
+                        14.75,
+                        15.23,
+                        50.15,
+                        48.8,
+                        40.91,
+                        27.67,
+                        22.28,
+                        13.9,
+                        6.78,
+                        24.91,
+                        37.82,
+                        21.83,
+                        34.21,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ]
+                }
+            ],
+            "Month": 5,
+            "NumberOfDays": 31,
+            "Year": 2024
+        },
+        {
+            "EnergyMeter_Id": "CH1000501234510000000000000162710",
+            "Series": [
+                {
+                    "name": "1-5:1.29.0",
+                    "data": [
+                        0.23,
+                        1.04,
+                        1.08,
+                        3.86,
+                        0.58,
+                        1.38,
+                        3.96,
+                        11.45,
+                        30.23,
+                        0.12,
+                        0.11,
+                        2.92,
+                        3.42,
+                        0.73,
+                        1.98,
+                        2.42,
+                        0.76,
+                        0.76,
+                        0.79,
+                        0.37,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null,
+                        null
+                    ]
+                }
+            ],
+            "Month": 5,
+            "NumberOfDays": 31,
+            "Year": 2024
+        }
+    ],
+    "granularity": "TW",
+    "module": "CustomerPortal",
+    "language": "fr",
+    "customization": {
+        "measurementDataColors": {
+            "1a5890f4-6179-4f41-a422-6470f0d18269": "#cccccc",
+            "298d885b-1767-4a5c-971c-dee1dd72d808": "#cccccc",
+            "69a1f5f0-ef4c-4c1d-9028-dfc0c608fc26": "#6e5b55",
+            "28fc3ca6-7215-48c4-8d3e-b8a8b53679f0": "#c0ab9c",
+            "f59842f0-1551-45bf-96a9-edf709d1104e": "#7591bc",
+            "fa263f7f-8c9f-4204-92b1-b2ba7fef8642": "#a1bf37",
+            "b596f961-05a6-44f2-9908-9e80974814ef": "#a1bf37",
+            "0d7ef0cd-d098-49dc-bb50-badd7c533981": "#fa9628",
+            "627743c4-e7ac-4a8e-8e42-8d68dbc786a0": "#fabb16",
+            "b76927a1-7e04-40cb-87fe-f91c4a19c899": "#c0ab9c",
+            "3f7c2606-790d-44d2-ac72-78d6e463ead2": "#6e5b55",
+            "77b35d9f-619e-4900-91f8-ae56a464e64d": "#a1bf37",
+            "15e0d5ba-b39f-4234-a0aa-2547b8db972a": "#a1bf37",
+            "64147a31-9dea-405e-ad73-3eb4e4590d6a": "#a1bf37",
+            "cebcf9c6-93ff-465e-b437-080f96a68e47": "#7591bc",
+            "85f62dd5-d790-4d65-9957-748c0f845758": "#c0ab9c",
+            "0b4df1f3-f8bb-49fb-933c-c60d178e27b4": "#6e5b55",
+            "33b97290-447e-4ec6-a077-a57b164f21f9": "#c0ab9c",
+            "03c1a3a2-d809-46fd-9061-d113f4a3053c": "#6e5b55",
+            "c8b3f5c1-cac6-4021-8d98-944463ca6b42": "#a1bf37",
+            "e0612aab-539a-4257-87a9-182ab48c2f3b": "#a1bf37",
+            "d357fb9c-7013-451c-98c6-e052267227f7": "#7591bc",
+            "4856ef9d-0ef2-4208-9772-3b5bc43c4bb1": "#7591bc",
+            "9822c584-6a1c-4d8b-9f06-ecf5af62550f": "#c0ab9c",
+            "03f634a0-5a89-4e29-a056-a2db868bde52": "#6e5b55",
+            "16db1111-cd8a-4015-a03c-f346e6f4bc0b": "#9e6d49",
+            "515cdae8-af36-4562-ad24-30b27dcc823e": "#fabb16",
+            "d7c8fe53-a28c-42b8-b8c7-3ac989f1b16b": "#c3a792",
+            "f9842686-e860-46e8-9ae7-19fbf044d808": "#9e6d49",
+            "e66e69a8-3792-4321-a4ba-d5e9d9a74c4f": "#c0c0c0",
+            "4263c849-cae2-4d4a-a51b-20cdd9f1f0cf": "#808080",
+            "a30cc1af-c290-4021-93ed-395900c90792": "#fabb16",
+            "6e1e43f3-e3f5-4dca-a078-cdd19b342c02": "#fa962b",
+            "d900ee61-d853-4ab9-b1e8-fe46885beb3b": "#fabb16",
+            "36297b55-f081-40ae-a0d6-05fc8424a9b3": "#fa9628",
+            "4f53f6a0-5f69-4b85-80b8-c87635774529": "#c0ab9c",
+            "3f1ef1ae-3e82-4200-8a7a-47c9c93f5498": "#6e5b55",
+            "982e7160-5437-4dcc-b9ef-802cfb25ff2d": "#fabb16",
+            "7565db37-407c-4d4f-8c37-d0f1a8cd4274": "#fa962b",
+            "4aaf6d6a-2af9-4e5a-9560-49e80badd5f7": "#fabb16",
+            "92d57786-5f43-4bf0-8cd5-9dc1da557ed1": "#fa962b",
+            "2b6ccc9c-be72-4b1b-abd0-7e69a52cc99e": "#fabb16",
+            "3d993faa-5d6c-457e-9ad7-7feab980fff5": "#fa962b",
+            "3ccc0229-f498-4b46-82ee-a32c4f54e170": "#a1bf37",
+            "5f35974b-7a2c-4f7d-a4f5-7d08cbab34e6": "#2e8488",
+            "14d47d6e-0fc8-4479-83f6-c00eefca723e": "#2e8488",
+            "76a86658-ca55-4801-ba19-a60cef9d5803": "#a8cacb",
+            "891fcd69-3300-4a5a-894b-d307cd15aedc": "#a8cacb",
+            "37499585-bda8-4f9e-b9c5-7701e88ca741": "#673e07",
+            "7616f8d9-b707-47c1-bddc-7fe8e9c6b9c6": "#673e07",
+            "e8715091-417e-4a74-a619-ed083638e72a": "#673e07",
+            "81917619-bab9-46cf-ba3c-b4b6ebc74da0": "#673e07",
+            "fea1426b-2e73-4e19-8bf3-de0000001a2f": "#7591bc",
+            "ba17cd6c-7597-4d56-9106-f9870f54a598": "#7591bc",
+            "15d5c98c-b981-4487-8a22-7aee4cae4c32": "#7591bc",
+            "1a18bcf1-54a2-4723-9c01-67ec4352e4af": "#7591bc",
+            "21d7ff79-f660-4a40-8adf-d34296e9ed4d": "#a1bf37",
+            "92bb7e68-9398-4d76-8e87-823e654cd4b0": "#6e5b55",
+            "c803f305-34cf-4408-9f79-e0c3514cf2d4": "#c0ab9c",
+            "800ed053-75e0-4403-8bf1-0f0a39ae00b0": "#2e8488",
+            "357fd5fe-751c-437b-b765-1c64134120ea": "#a8cacb",
+            "f6e7d56a-ccae-48ba-a7b0-82f827bdbe34": "#673e07",
+            "b0cfb70f-d925-44b4-b0f6-3b2f42cb8176": "#673e07",
+            "a116316c-2f64-44bf-a9fb-d226dc16679c": "#c0ab9c",
+            "b21a1771-4c5f-4fc5-bb48-fe9ba8070234": "#6e5b55",
+            "8356f216-e804-494b-8c3c-96bc3619402c": "#c0ab9c",
+            "a3dd8c96-6294-4a98-89ce-b9e581833cef": "#6e5b55",
+            "7ba0db96-8e42-432d-8c79-efd80f8d904f": "#fabb16",
+            "0599c437-4061-4fb1-82d7-1c5ff01008bc": "#fa9628",
+            "da30f390-f56e-4411-829d-3f78aca204f1": "#a1bf37",
+            "4e3df780-d764-4b29-a26b-db53714cb36e": "#a1bf37",
+            "763564d8-58db-4d60-98f1-7a9d5244af68": "#a1bf37",
+            "a389803d-dbd2-493f-a325-b18602fc91b6": "#a1bf37",
+            "dac1aa3f-a12b-44d9-85ff-6ad239615980": "#a1bf37",
+            "2988b2ae-25a0-4dda-9124-1a5460477a0f": "#7591bc",
+            "4a30b8f7-0b3a-42cc-a17d-31da97b82881": "#7591bc",
+            "d2e8abc9-55e6-4f9c-91df-40649c67d72d": "#c0ab9c",
+            "8da7a422-c380-4f77-9e6b-b644204aedb6": "#6e5b55",
+            "714181f6-7a71-4279-a028-99de5deebae8": "#fabb16",
+            "e5d19093-87c7-4b3c-92da-ef2002a03e7d": "#fa962b",
+            "0bb05c54-91d0-4637-b7ed-5561acd35382": "#fabb16",
+            "cb85011e-c315-4c4e-9c15-b79dd4bbdbcb": "#fa962b"
+        },
+        "mainColors": {
+            "primaryColor": "#262b5a",
+            "primaryLightColor": "#b4bfe3",
+            "primaryContrastColor": "#f7f7f7",
+            "disabledColor": "#9f9f9f",
+            "pageBackgroundColor": "#ffffff",
+            "boxColor": "#ffffff",
+            "moduleTitleColor": "#000000",
+            "boxTitleColor": "#2c6ab2",
+            "titleColor": "#000000",
+            "textColor": "#000000",
+            "boxShadowColor": "#c0c0c0",
+            "boxShadowOffsetX": 0,
+            "boxShadowOffsetY": 0,
+            "boxRadiusSmall": 10,
+            "boxRadiusMedium": 10,
+            "boxShadowBlur": 18,
+            "boxShadowSpread": 0,
+            "linkColor": "#0f93ff"
+        }
+    },
+    "dataPointConfigurations": [
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "1-5:1.9.1",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Vorschub Wirkenergie NT"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "1a5890f4-6179-4f41-a422-6470f0d18269"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "1-5:1.9.2",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": " Vorschub Wirkenergie HT"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "298d885b-1767-4a5c-971c-dee1dd72d808"
+        },
+        {
+            "ContractType": "CurrentAndGrid",
+            "DataPointTerm": "1-1:1.8.1",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Hochtarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": true,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "f9842686-e860-46e8-9ae7-19fbf044d808"
+        },
+        {
+            "ContractType": "Water",
+            "DataPointTerm": "8-1:11.29.0",
+            "Unit": "m³",
+            "Unit_Id": "12D2A32F-0E97-4D8B-A7E9-EB713BC1CD54",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Wasserverbrauch"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "1a18bcf1-54a2-4723-9c01-67ec4352e4af"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "ISE_HC_3",
+            "Unit": "kvarh",
+            "Unit_Id": "3478D25D-6CC7-40F1-AB24-C41796940B6F",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Blindstrom Hochtarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "800ed053-75e0-4403-8bf1-0f0a39ae00b0"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "ISE_HC_4",
+            "Unit": "kvarh",
+            "Unit_Id": "3478D25D-6CC7-40F1-AB24-C41796940B6F",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Blindstrom Niedertarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "357fd5fe-751c-437b-b765-1c64134120ea"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "ISE_HC_10",
+            "Unit": "kW",
+            "Unit_Id": "D351DAD5-B3F2-42CE-B00D-49B70B2236FC",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Leistung"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "f6e7d56a-ccae-48ba-a7b0-82f827bdbe34"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "ISE_HC_12",
+            "Unit": "kW",
+            "Unit_Id": "D351DAD5-B3F2-42CE-B00D-49B70B2236FC",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Leistung"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "b0cfb70f-d925-44b4-b0f6-3b2f42cb8176"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "ISE_HC_80",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Hochtarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "8356f216-e804-494b-8c3c-96bc3619402c"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "ISE_HC_81",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Niedertarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "a3dd8c96-6294-4a98-89ce-b9e581833cef"
+        },
+        {
+            "ContractType": "ReturnDelivery",
+            "DataPointTerm": "ISE_HC_-80",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Rücklieferung Hochtarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "7ba0db96-8e42-432d-8c79-efd80f8d904f"
+        },
+        {
+            "ContractType": "ReturnDelivery",
+            "DataPointTerm": "ISE_HC_-81",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Rücklieferung Niedertarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "0599c437-4061-4fb1-82d7-1c5ff01008bc"
+        },
+        {
+            "ContractType": "GasEnergy",
+            "DataPointTerm": "ISE_HC_102",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Gasverbrauch"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "da30f390-f56e-4411-829d-3f78aca204f1"
+        },
+        {
+            "ContractType": "GasEnergy",
+            "DataPointTerm": "ISE_HC_130",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Gasverbrauch"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "4e3df780-d764-4b29-a26b-db53714cb36e"
+        },
+        {
+            "ContractType": "GasEnergy",
+            "DataPointTerm": "ISE_HC_131",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Gasverbrauch"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "763564d8-58db-4d60-98f1-7a9d5244af68"
+        },
+        {
+            "ContractType": "GasEnergy",
+            "DataPointTerm": "ISE_HC_136",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Gasverbrauch"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "a389803d-dbd2-493f-a325-b18602fc91b6"
+        },
+        {
+            "ContractType": "GasGrid",
+            "DataPointTerm": "ISE_HC_137",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Gasverbrauch"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "dac1aa3f-a12b-44d9-85ff-6ad239615980"
+        },
+        {
+            "ContractType": "Water",
+            "DataPointTerm": "ISE_HC_200",
+            "Unit": "m³",
+            "Unit_Id": "12D2A32F-0E97-4D8B-A7E9-EB713BC1CD54",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Wasserverbrauch"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "2988b2ae-25a0-4dda-9124-1a5460477a0f"
+        },
+        {
+            "ContractType": "Water",
+            "DataPointTerm": "ISE_HC_300",
+            "Unit": "m³",
+            "Unit_Id": "12D2A32F-0E97-4D8B-A7E9-EB713BC1CD54",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Wasserverbrauch"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "4a30b8f7-0b3a-42cc-a17d-31da97b82881"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "ISE_HC_616",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Hochtarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "d2e8abc9-55e6-4f9c-91df-40649c67d72d"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "ISE_HC_617",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Niedertarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "8da7a422-c380-4f77-9e6b-b644204aedb6"
+        },
+        {
+            "ContractType": "ReturnDelivery",
+            "DataPointTerm": "ISE_HC_-616",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Rücklieferung Hochtarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "714181f6-7a71-4279-a028-99de5deebae8"
+        },
+        {
+            "ContractType": "ReturnDelivery",
+            "DataPointTerm": "ISE_HC_-617",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Rücklieferung Niedertarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "e5d19093-87c7-4b3c-92da-ef2002a03e7d"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "ISE_HC_631",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Hochtarif / Strom von der PV-Anlage Dach"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "0bb05c54-91d0-4637-b7ed-5561acd35382"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "ISE_HC_632",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Niedertarif / Strom von der PV-Anlage Dach"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "cb85011e-c315-4c4e-9c15-b79dd4bbdbcb"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE_HC_85",
+            "Unit": "?",
+            "Unit_Id": "068b5e65-7062-4796-a8cd-c98ca87ca95e",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Gratis-Strom 19.6.15 Hochtarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": [
+                "P2P",
+                "CustomerPortal",
+                "eMobility",
+                "SmartBuilding",
+                "CertOfOrigin",
+                "MarketPlace",
+                "Shop",
+                "DirectMarketing",
+                "OrtsNetz",
+                "Pricewatch",
+                "ContractManagement",
+                "EMFM",
+                "ZEV"
+            ],
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "b09d898a-6292-4bd6-8a5c-1d80df59fa46"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE_HC_86",
+            "Unit": "?",
+            "Unit_Id": "068b5e65-7062-4796-a8cd-c98ca87ca95e",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Gratis-Strom 19.6.15 Niedertarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": [
+                "P2P",
+                "CustomerPortal",
+                "eMobility",
+                "SmartBuilding",
+                "CertOfOrigin",
+                "MarketPlace",
+                "Shop",
+                "DirectMarketing",
+                "OrtsNetz",
+                "Pricewatch",
+                "ContractManagement",
+                "EMFM",
+                "ZEV"
+            ],
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "3391dc6b-9d56-48be-a80e-9790a92e73c4"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE_HC_-610",
+            "Unit": "?",
+            "Unit_Id": "068b5e65-7062-4796-a8cd-c98ca87ca95e",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch HKN NT Meldung"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": [
+                "P2P",
+                "CustomerPortal",
+                "eMobility",
+                "SmartBuilding",
+                "CertOfOrigin",
+                "MarketPlace",
+                "Shop",
+                "DirectMarketing",
+                "OrtsNetz",
+                "Pricewatch",
+                "ContractManagement",
+                "EMFM",
+                "ZEV"
+            ],
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "98c270bc-2827-4d8e-8252-36fed5c0a1bd"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": " "
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": [
+                "P2P",
+                "CustomerPortal",
+                "eMobility",
+                "SmartBuilding",
+                "CertOfOrigin",
+                "MarketPlace",
+                "Shop",
+                "DirectMarketing",
+                "OrtsNetz",
+                "Pricewatch",
+                "ContractManagement",
+                "EMFM",
+                "ZEV"
+            ],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "b032e5e2-013f-4805-8a72-24c2c4636c0c"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE_HC_633",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch EVO DL Hoch"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": [
+                "P2P",
+                "CustomerPortal",
+                "eMobility",
+                "SmartBuilding",
+                "CertOfOrigin",
+                "MarketPlace",
+                "Shop",
+                "DirectMarketing",
+                "OrtsNetz",
+                "Pricewatch",
+                "ContractManagement",
+                "EMFM",
+                "ZEV"
+            ],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "34159f03-fcc2-40c7-8a1d-028c0fb3050c"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE_HC_634",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch EVO DL Nieder"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": [
+                "P2P",
+                "CustomerPortal",
+                "eMobility",
+                "SmartBuilding",
+                "CertOfOrigin",
+                "MarketPlace",
+                "Shop",
+                "DirectMarketing",
+                "OrtsNetz",
+                "Pricewatch",
+                "ContractManagement",
+                "EMFM",
+                "ZEV"
+            ],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "69d81059-192f-46a9-91c2-bb8b9c9a5a81"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE_HC_-613",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch HKN Lieferung"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": [
+                "P2P",
+                "CustomerPortal",
+                "eMobility",
+                "SmartBuilding",
+                "CertOfOrigin",
+                "MarketPlace",
+                "Shop",
+                "DirectMarketing",
+                "OrtsNetz",
+                "Pricewatch",
+                "ContractManagement",
+                "EMFM",
+                "ZEV"
+            ],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "6b777ecf-d365-4de0-901a-a36f284cf2e6"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE_HC_-609",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch HKN HT Meldung"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": [
+                "P2P",
+                "CustomerPortal",
+                "eMobility",
+                "SmartBuilding",
+                "CertOfOrigin",
+                "MarketPlace",
+                "Shop",
+                "DirectMarketing",
+                "OrtsNetz",
+                "Pricewatch",
+                "ContractManagement",
+                "EMFM",
+                "ZEV"
+            ],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "9981b243-462e-44c4-92c5-144435e59985"
+        },
+        {
+            "ContractType": "Grid",
+            "DataPointTerm": "ISE_HC_51",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Niedertarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": [
+                "P2P",
+                "CustomerPortal",
+                "eMobility",
+                "SmartBuilding",
+                "CertOfOrigin",
+                "MarketPlace",
+                "Shop",
+                "DirectMarketing",
+                "OrtsNetz",
+                "Pricewatch",
+                "ContractManagement",
+                "EMFM",
+                "ZEV"
+            ],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "b21a1771-4c5f-4fc5-bb48-fe9ba8070234"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE_HC_100",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Gasbezug Sarina"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "8c8cc882-3d4c-4652-a14b-e0c6c9371261"
+        },
+        {
+            "ContractType": "Grid",
+            "DataPointTerm": "ISE_HC_50",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Hochtarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": [
+                "P2P",
+                "CustomerPortal",
+                "eMobility",
+                "SmartBuilding",
+                "CertOfOrigin",
+                "MarketPlace",
+                "Shop",
+                "DirectMarketing",
+                "OrtsNetz",
+                "Pricewatch",
+                "ContractManagement",
+                "EMFM",
+                "ZEV"
+            ],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": "BAR_CHART",
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": [],
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": [],
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "a116316c-2f64-44bf-a9fb-d226dc16679c"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "1-5:1.29.0",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch"
+                },
+                {
+                    "IsDefault": false,
+                    "Language": "fr",
+                    "Name": "Consumptionééé"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": "BAR_CHART",
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": [],
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": [],
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "16db1111-cd8a-4015-a03c-f346e6f4bc0b"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE_HC_654",
+            "Unit": "?",
+            "Unit_Id": "068b5e65-7062-4796-a8cd-c98ca87ca95e",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch GS EN Erdgas Info"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": [
+                "P2P",
+                "CustomerPortal",
+                "eMobility",
+                "SmartBuilding",
+                "CertOfOrigin",
+                "MarketPlace",
+                "Shop",
+                "DirectMarketing",
+                "OrtsNetz",
+                "Pricewatch",
+                "ContractManagement",
+                "EMFM",
+                "ZEV"
+            ],
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "7db45e2f-0cd0-4327-aaf9-1c9400a6d0c2"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE_HC_654",
+            "Unit": "?",
+            "Unit_Id": "068b5e65-7062-4796-a8cd-c98ca87ca95e",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch GS EN Erdgas Info"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": [
+                "P2P",
+                "CustomerPortal",
+                "eMobility",
+                "SmartBuilding",
+                "CertOfOrigin",
+                "MarketPlace",
+                "Shop",
+                "DirectMarketing",
+                "OrtsNetz",
+                "Pricewatch",
+                "ContractManagement",
+                "EMFM",
+                "ZEV"
+            ],
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "fc8cd844-f0c5-4463-bd2f-f278371dab10"
+        },
+        {
+            "ContractType": "GasEnergy",
+            "DataPointTerm": "7-5:31.29.0",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Gasverbrauch 1"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": true,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": "BAR_CHART",
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": [],
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": [],
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "77b35d9f-619e-4900-91f8-ae56a464e64d"
+        },
+        {
+            "ContractType": "Gas",
+            "DataPointTerm": "7-1:11.7.0",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Gasverbrauch 2"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": true,
+            "Hide": false,
+            "HiddenModules": null,
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": "BAR_CHART",
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": [],
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": [],
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "64147a31-9dea-405e-ad73-3eb4e4590d6a"
+        },
+        {
+            "ContractType": "ReturnDelivery",
+            "DataPointTerm": "1-5:2.29.0",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Rücklieferung"
+                }
+            ],
+            "Invert": true,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": [],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": "BAR_CHART",
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": [],
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": [],
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "515cdae8-af36-4562-ad24-30b27dcc823e"
+        },
+        {
+            "ContractType": "CurrentAndGrid",
+            "DataPointTerm": "1-1:1.8.2",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch Niedertarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": true,
+            "Hide": false,
+            "HiddenModules": [],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": "BAR_CHART",
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": [],
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": [],
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "d7c8fe53-a28c-42b8-b8c7-3ac989f1b16b"
+        },
+        {
+            "ContractType": "DistinctHeating",
+            "DataPointTerm": "ISE_HC_648",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Wärmeverbrauch"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": false,
+            "HiddenModules": [],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": "BAR_CHART",
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": [],
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": [],
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": {},
+            "_id": "07bba47e-bd81-4c08-8cc1-adeac057c17e"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE_HC_-631",
+            "Unit": "?",
+            "Unit_Id": "068b5e65-7062-4796-a8cd-c98ca87ca95e",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch EVO Hoch"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "69003812-5c92-413a-9d35-c874b4cc9664"
+        },
+        {
+            "ContractType": "Unknown",
+            "DataPointTerm": "ISE_HC_-632",
+            "Unit": "?",
+            "Unit_Id": "068b5e65-7062-4796-a8cd-c98ca87ca95e",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Verbrauch EVO Nieder"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": false,
+            "Hide": true,
+            "HiddenModules": null,
+            "Categories": null,
+            "ChartType": null,
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": null,
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": null,
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": null,
+            "_id": "c754c7cc-39a2-4ba8-a954-64f7e1cdb23d"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "1-1:1.8.0*255",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "[Demo] Stromverbrauch E-Mobility"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": true,
+            "Hide": false,
+            "HiddenModules": [],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": "BAR_CHART",
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": [],
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": [],
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": {},
+            "_id": "20c00690-b313-4f57-94c7-9fe652913d46"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "1.1.1-1-1-.0",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "eMobility Energie"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": true,
+            "Hide": false,
+            "HiddenModules": [],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": "BAR_CHART",
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": [],
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": [],
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": {},
+            "_id": "2e38e46d-4f60-44a4-986d-7dbbdedc6054"
+        },
+        {
+            "ContractType": "Current",
+            "DataPointTerm": "1-0:1.29.0",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Energie E-Mobility 12.12."
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": true,
+            "Hide": false,
+            "HiddenModules": [],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": "BAR_CHART",
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": [],
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": [],
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": {},
+            "_id": "1766b785-7205-46d1-a1b0-b4ac5500e8ee"
+        },
+        {
+            "ContractType": "ReturnDelivery",
+            "DataPointTerm": "1-1:2.8.2",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Rücklieferung Niedertarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": true,
+            "Hide": false,
+            "HiddenModules": [],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": "AREA_CHART",
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": [],
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": [],
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": {},
+            "_id": "4263c849-cae2-4d4a-a51b-20cdd9f1f0cf"
+        },
+        {
+            "ContractType": "ReturnDelivery",
+            "DataPointTerm": "1-1:2.8.1",
+            "Unit": "kWh",
+            "Unit_Id": "AD77C039-FF40-4899-935B-A79C9355E3C4",
+            "Namespaces": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": "Rücklieferung Hochtarif"
+                }
+            ],
+            "Invert": false,
+            "Build_Difference": false,
+            "Billing_Relevance": true,
+            "Hide": false,
+            "HiddenModules": [],
+            "Categories": [
+                {
+                    "IsDefault": true,
+                    "Language": "de",
+                    "Name": ""
+                }
+            ],
+            "ChartType": "AREA_CHART",
+            "SeriesLayerIndex": 0,
+            "VirtualOverrideDataPointConfiguration": [],
+            "IsVirtualSeriesOverride": false,
+            "VirtualSeriesOverridePeriods": [],
+            "IsMainConsumptionMeter": false,
+            "IsMainProductionMeter": false,
+            "IsOwnConsumption": false,
+            "IsCons": false,
+            "IsGridConsumption": false,
+            "IsExcess": false,
+            "NoiseFilter": {},
+            "_id": "e66e69a8-3792-4321-a4ba-d5e9d9a74c4f"
+        }
+    ],
+    "buildingName": "My building name",
+    "solutionLogoUrl": "https://vgttewo.blob.core.windows.net/styles/previewSolutionLogo.jpg",
+    "additionalCustomerInfos": {
+        "contractPartner": "Vario Casa Gmbh",
+        "address":"Flüelistrass 50, 6000 Luzern"
+    }
+}
