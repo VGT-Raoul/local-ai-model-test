@@ -143,11 +143,12 @@ export class FunctionPredictor {
     const model = tf.sequential();
     model.add(
       tf.layers.lstm({
-        units: 50,
+        units: 100,
         inputShape: inputShape,
         returnSequences: false,
       })
     );
+    model.add(tf.layers.dense({ units: 50, activation: 'relu' }));
     model.add(tf.layers.dense({ units: 25, activation: 'relu' }));
     model.add(tf.layers.dense({ units: 1 }));
     return model;
